@@ -1,0 +1,161 @@
+Company Employee Handbook - Test Document
+
+Document Version: 1.0
+Last Updated: March 2026
+
+==================================================
+1. ONBOARDING PROCESS
+==================================================
+All new employees must complete the onboarding process within their first five business days.
+
+The onboarding process has 3 steps:
+1. Submit government-issued ID proof to HR.
+2. Complete HR orientation and policy acknowledgment.
+3. Collect laptop, badge, and MFA setup instructions from IT.
+
+The hiring manager is responsible for confirming that the employee has completed all onboarding tasks.
+
+==================================================
+2. ANNUAL LEAVE POLICY
+==================================================
+Employees are eligible for annual leave after completing 30 days of employment.
+
+Annual leave requests must be submitted through the HR portal.
+Employees should submit leave requests at least 5 business days in advance whenever possible.
+Emergency leave can be submitted on the same day with manager approval.
+
+Managers are expected to approve or reject leave requests within 2 business days.
+
+==================================================
+3. PASSWORD RESET AND IT HELPDESK
+==================================================
+For password reset issues, employees should contact the IT helpdesk.
+
+IT Helpdesk Contact Methods:
+- Email: ithelpdesk@company.com
+- Phone: 800-555-0199
+- Internal portal ticket category: Account Access
+
+Standard password reset requests are handled during business hours from 8:00 AM to 6:00 PM Central Time.
+Critical account lockout issues for production support staff are handled 24/7.
+
+==================================================
+4. TRAVEL REIMBURSEMENT POLICY
+==================================================
+Travel reimbursement requests must be submitted within 10 calendar days after the trip is completed.
+
+Eligible expenses include:
+- Flight tickets
+- Hotel accommodation
+- Taxi or rideshare to and from the airport
+- Meals up to $60 per day
+
+Non-reimbursable expenses include:
+- Personal shopping
+- Entertainment
+- Room service above the daily meal limit
+
+Employees must attach itemized receipts for all claims above $25.
+
+==================================================
+5. REMOTE WORK POLICY
+==================================================
+Employees may work remotely up to 3 days per week with manager approval.
+
+All remote employees must:
+- Use company-issued devices
+- Connect through the corporate VPN
+- Enable multi-factor authentication
+- Avoid storing company data on personal devices
+
+Repeated VPN non-compliance may result in temporary suspension of remote access.
+
+==================================================
+6. SECURITY INCIDENT REPORTING
+==================================================
+Any suspected phishing email, malware alert, or unauthorized access attempt must be reported within 1 hour.
+
+Employees should report security incidents to:
+- security@company.com
+- The Security Incident Hotline: 800-555-0111
+
+If the issue involves a lost laptop, the employee must also notify IT immediately so the device can be remotely locked.
+
+==================================================
+7. EQUIPMENT REQUESTS
+==================================================
+Standard equipment requests must be submitted through the Service Portal.
+
+Common equipment request turnaround times:
+- Keyboard or mouse: 2 business days
+- Monitor: 3 business days
+- Laptop replacement: 5 business days
+- Docking station: 4 business days
+
+Urgent replacements require director approval.
+
+==================================================
+8. BENEFITS ENROLLMENT
+==================================================
+Employees must complete benefits enrollment within 14 days of their start date.
+
+Available benefits include:
+- Medical insurance
+- Dental insurance
+- Vision insurance
+- 401(k) retirement plan
+- Life insurance
+
+Questions about benefits should be sent to benefits@company.com.
+
+==================================================
+9. EXPENSE APPROVAL WORKFLOW
+==================================================
+Business expense claims follow this workflow:
+1. Employee submits expense in the Expense Portal.
+2. Manager reviews and approves the submission.
+3. Finance validates receipts and coding.
+4. Reimbursement is paid in the next payroll cycle.
+
+Finance reviews complete expense submissions within 4 business days.
+
+==================================================
+10. VISITOR ACCESS POLICY
+==================================================
+All office visitors must sign in at reception and wear a visitor badge at all times.
+
+Employees hosting visitors are responsible for:
+- Meeting the visitor at reception
+- Escorting the visitor in restricted areas
+- Ensuring the badge is returned before departure
+
+==================================================
+SAMPLE QUESTIONS YOU CAN TEST
+==================================================
+1. What is the onboarding process?
+2. What is the second step in onboarding?
+3. How should annual leave requests be submitted?
+4. Who handles password reset issues?
+5. What expenses are reimbursable during travel?
+6. How many remote work days are allowed?
+7. When should security incidents be reported?
+8. What is the expense approval workflow?
+9. How long does laptop replacement take?
+10. When must benefits enrollment be completed?
+
+==================================================
+FOLLOW-UP QUESTIONS FOR MULTI-TURN TESTING
+==================================================
+- What is the second step?
+- Who is responsible for confirming completion?
+- What is the phone number for that team?
+- What is the deadline for that?
+- Which items are not reimbursable?
+
+==================================================
+NEGATIVE TEST QUESTIONS
+==================================================
+- What is the maternity leave duration?
+- What is the company stock purchase discount?
+- What cloud provider does the company use?
+- What is the cafeteria menu for Fridays?
